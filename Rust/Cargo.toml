@@ -10,4 +10,4 @@ edition = "2021"
 [lib]
 
 [workspace]
-members = ["./20*/day-*"]
+members = ["./20*/day-*", "2026/day-03"]
